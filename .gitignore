@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+.env
+outputs/
+uploads/
+models/
+*.pt
+
+.venv/
+venv/
